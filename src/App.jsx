@@ -610,7 +610,9 @@ export default function App() {
     <div style={styles.app}>
       <nav style={styles.nav}>
         <div style={styles.logo}>
-          <div style={{ width: "36px", height: "36px", background: colors.gold, borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.1rem" }}>🎓</div>
+          <div style={{ width: "36px", height: "36px" , background: colors.gold, borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.1rem" }}>
+            <img style={{display:'flex', width:'50px', borderRadius:'20px'}} src="photo.jpg" alt="" />
+          </div>
           <div style={styles.logoText}><div>CPFC</div><div style={{ fontSize: "0.7rem", color: "#7A90A8", fontWeight: "normal" }}>Cap-Haïtien</div></div>
         </div>
         <div style={styles.navLinks}>

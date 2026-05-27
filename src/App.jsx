@@ -286,7 +286,7 @@ function ImageCarousel() {
             fontSize: "0.7rem",
             backdropFilter: "blur(4px)",
           }}>
-            📸 Remplacez par vos photos
+       
           </div>
         </div>
 
